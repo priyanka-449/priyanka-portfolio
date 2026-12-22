@@ -1,276 +1,414 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <title>Priyanka Sharma | Portfolio</title>
 
     <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link href="style.css" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-    <nav class="navbar">
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
 
-        <!-- Logo -->
-        <h2 class="logo">Priyanka<span>.</span></h2>
+        <a class="navbar-brand fw-bold" href="#home">
+            Priyanka<span class="text-warning">.</span>
+        </a>
 
-        <!-- Desktop Navigation -->
-        <ul class="nav-links desktop-menu">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
-        <!-- Mobile Hamburger Menu -->
-        <details class="mobile-menu">
+        <div class="collapse navbar-collapse" id="navbarMenu">
 
-            <summary class="menu-btn">
-                ☰
-            </summary>
+            <ul class="navbar-nav ms-auto">
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#education">Education</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
             </ul>
-
-        </details>
-
-    </nav>
-</header>
-
-
-    <!--- Home Section -->
-    <section class="home" id="home">
-        <div class="home-content">
-            <p class="welcome">Welcome To My Portfolio</p>
-            <h1>Hi, I am <span>Priyanka Sharma</span></h1>
-            <h2>Frontend Developer</h2>
-            <p>
-                I am a passionate frontend developer who loves
-                creating attractive, responsive and user-friendly
-                websites. I enjoy learning new technologies
-                and building creative projects.
-            </p>
-            <div class="home-buttons">
-                <a href="#projects" class="btn">View My Work</a>
-                <a href="#contact" class="btn secondary-btn">Contact Me</a>
-            </div>
-
         </div>
-    </section>
+    </div>
+</nav>
 
-    <!-- About Section --->
 
-    <section class="about section" id="about">
-        <h2 class="section-title">About <span>Me</span> </h2>
-        <div class="about-content">
-            <div class="about-text">
-                <h3>Let Me Introduce Myself</h3>
-                <p>
-                    Hello! My name is Priyanka Sharma.
-                    I have completed my Bachelor of Computer
-                    Applications (BCA) and I am currently
-                    pursuing my Master of Science in Information
-                    Technology (MScIT).
+<!-- HOME SECTION -->
+<section id="home" class="home-section">
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+
+            <div class="col-lg-8">
+
+                <p class="text-warning fw-semibold">
+                    WELCOME TO MY PORTFOLIO
                 </p>
 
-                <p>
-                    I am interested in web development and
-                    frontend technologies. I enjoy designing
-                    websites and converting creative ideas
-                    into real web applications.
+                <h1 class="display-4 fw-bold">
+                    Hi, I am <span class="text-primary">Priyanka Sharma</span>
+                </h1>
+
+                <h2 class="h3 mt-3">Frontend Developer</h2>
+
+                <p class="lead mt-4">
+                    I am a passionate frontend developer who loves
+                    creating attractive, responsive and user-friendly
+                    websites. I enjoy learning new technologies
+                    and building creative projects.
                 </p>
 
-                <p>
-                    My goal is to become a skilled frontend
-                    developer and continuously improve my
-                    technical knowledge.
-                </p>
+                <a href="#projects" class="btn btn-primary btn-lg mt-3">
+                    View My Work
+                </a>
+
+                <a href="#contact" class="btn btn-outline-light btn-lg mt-3">
+                    Contact Me
+                </a>
 
             </div>
-
         </div>
+    </div>
+</section>
 
-    </section>
 
-         <!-- Skills Section -->
-       <section class="skills section" id="skills">
+<!-- ABOUT SECTION -->
+<section id="about" class="py-5">
+    <div class="container">
 
-           <h2 class="section-title">My <span>Skills</span></h2>
+        <h2 class="section-title text-center mb-5">
+            About <span class="text-primary">Me</span>
+        </h2>
 
-           <div class="skills-container">
+        <div class="row justify-content-center">
 
-               <div class="skills-card">
-                   <h3>HTML5</h3>
-                   <p>Creating structured web pages.</p>
-               </div>
+            <div class="col-lg-9">
 
-               <div class="skills-card">
-                   <h3>CSS</h3>
-                   <p>Styling and responsive website design.</p>
-               </div>
+                <div class="about-card p-4 shadow-sm rounded">
 
-               <div class="skills-card">
-                   <h3>JavaScript</h3>
-                   <p>Adding Functionality and interactivity.</p>
-               </div>
+                    <h3>Let Me Introduce Myself</h3>
 
-               <div class="skills-card">
-                   <h3>BootStrap</h3>
-                   <p>Using Bootstrap framework.</p>
-               </div>
+                    <p>
+                        Hello! My name is Priyanka Sharma.
+                        I have completed my Bachelor of Computer
+                        Applications (BCA) and I am currently
+                        pursuing my Master of Science in Information
+                        Technology (MScIT).
+                    </p>
 
-                <div class="skills-card">
-                    <h3>Git and GitHub</h3>
-                    <p>Manging and sharing code.</p>
+                    <p>
+                        I am interested in web development and
+                        frontend technologies. I enjoy designing
+                        websites and converting creative ideas
+                        into real web applications.
+                    </p>
+
+                    <p>
+                        My goal is to become a skilled frontend
+                        developer and continuously improve my
+                        technical knowledge.
+                    </p>
+
                 </div>
-           </div>
-       </section>
-
-    <!---  Project Section -->
-<section class="projects section" id="projects">
-
-    <h2 class="section-title">My <span>Projects</span></h2>
-
-    <div class="projects-container">
-
-        <div class="project-card">
-
-            <h3>Shopping cart application</h3>
-
-            <p>
-                A React shopping cart application
-                with add-to-cart functionality,
-                quantity management and total price calculation.
-            </p>
-
-            <p class="technology"> React JS  </p>
-
+            </div>
         </div>
-
-
-        <div class="project-card">
-
-            <h3>Todo List</h3>
-
-            <p>
-                A task management application where
-                users can add, delete and complete tasks.
-            </p>
-
-            <p class="technology">React JS | CSS</p>
-
-        </div>
-
-        <div class="project-card">
-
-            <h3>SkillSwap</h3>
-
-            <p>
-                A skill-sharing platform that allows
-                users to exchange skills and learn
-                from each other.
-            </p>
-
-            <p class="technology">React | Node.js | MongoDB</p>
-    </div>
-
     </div>
 </section>
 
 
-      <!--- Education Section  -->
-<section class="education section" id="education">
+<!-- SKILLS SECTION -->
+<section id="skills" class="py-5 bg-light">
 
-    <h2 class="section-title">My <span>Education</span></h2>
+    <div class="container">
 
-    <div class="education-container">
+        <h2 class="section-title text-center mb-5">
+            My <span class="text-primary">Skills</span>
+        </h2>
 
-        <div class="education-card">
+        <div class="row g-4">
 
-            <h3>Master of Science in Information Technology</h3>
+            <div class="col-md-6 col-lg-4">
+                <div class="card skill-card h-100 text-center p-4">
+                    <div class="card-body">
+                        <h3 class="card-title">HTML5</h3>
+                        <p>Creating structured web pages.</p>
+                    </div>
+                </div>
+            </div>
 
-            <p>Shree Ram Krishna College Sarvajanik University </p>
-            <p>Currently Pursuing</p>
+            <div class="col-md-6 col-lg-4">
+                <div class="card skill-card h-100 text-center p-4">
+                    <div class="card-body">
+                        <h3>CSS</h3>
+                        <p>Styling and responsive website design.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card skill-card h-100 text-center p-4">
+                    <div class="card-body">
+                        <h3>JavaScript</h3>
+                        <p>Adding functionality and interactivity.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card skill-card h-100 text-center p-4">
+                    <div class="card-body">
+                        <h3>Bootstrap</h3>
+                        <p>Using Bootstrap framework.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card skill-card h-100 text-center p-4">
+                    <div class="card-body">
+                        <h3>Git & GitHub</h3>
+                        <p>Managing and sharing code.</p>
+                    </div>
+                </div>
+            </div>
+
         </div>
+    </div>
+</section>
 
-            <div class="education-card">
-                <h3>Bachelor of Computer Applications</h3>
 
-                <p>Vanita Vishram Women's University</p>
+<!-- PROJECTS SECTION -->
+<section id="projects" class="py-5">
 
-                <p>2022 - 2025 | CGPA: 8.00</p>
+    <div class="container">
+
+        <h2 class="section-title text-center mb-5">
+            My <span class="text-primary">Projects</span>
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100 shadow-sm">
+
+                    <div class="card-body p-4">
+
+                        <h3 class="card-title h4">
+                            Shopping Cart Application
+                        </h3>
+
+                        <p class="card-text">
+                            A React shopping cart application
+                            with add-to-cart functionality,
+                            quantity management and total price calculation.
+                        </p>
+
+                        <span class="badge bg-primary">
+                                React JS
+                            </span>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100 shadow-sm">
+
+                    <div class="card-body p-4">
+
+                        <h3 class="card-title h4">Todo List</h3>
+
+                        <p class="card-text">
+                            A task management application where
+                            users can add, delete and complete tasks.
+                        </p>
+
+                        <span class="badge bg-primary">
+                                React JS | CSS
+                            </span>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100 shadow-sm">
+
+                    <div class="card-body p-4">
+
+                        <h3 class="card-title h4">SkillSwap</h3>
+
+                        <p class="card-text">
+                            A skill-sharing platform that allows
+                            users to exchange skills and learn
+                            from each other.
+                        </p>
+
+                        <span class="badge bg-primary">
+                                React | Node.js | MongoDB
+                            </span>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- EDUCATION SECTION -->
+<section id="education" class="py-5 bg-light">
+
+    <div class="container">
+
+        <h2 class="section-title text-center mb-5">
+            My <span class="text-primary">Education</span>
+        </h2>
+
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-lg-6">
+                <div class="card education-card h-100 p-3">
+                    <div class="card-body">
+                        <h3 class="h5">Master of Science in Information Technology</h3>
+                        <p>Shree Ramkrishna Institute of Computer Education and Applied Sciences</p>
+                        <span class="badge bg-success">Currently Pursuing</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="card education-card h-100 p-3">
+                    <div class="card-body">
+                        <h3 class="h5">Bachelor of Computer Applications</h3>
+                        <p>Vanita Vishram Women's University</p>
+                        <p>2022 - 2025 | CGPA: 8.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="card education-card p-3">
+                    <div class="card-body">
+                        <h3 class="h5">Certifications</h3>
+                        <p>UI/UX Design - Nandi Mahindra</p>
+                        <p>Adobe Photoshop Certification</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="py-5">
+
+    <div class="container">
+
+        <h2 class="section-title text-center mb-3">
+            Contact <span class="text-primary">Me</span>
+        </h2>
+
+        <p class="text-center mb-5">
+            Have a project or opportunity in mind?
+            Feel free to contact me.
+        </p>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-7">
+
+                <form id="contactForm">
+
+                    <div class="mb-3">
+                        <input type="text" id="name"
+                               class="form-control form-control-lg"
+                               placeholder="Your Name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="email" id="email"
+                               class="form-control form-control-lg"
+                               placeholder="Your Email" required>
+                    </div>
+
+                    <div class="mb-3">
+                            <textarea id="message"
+                                      class="form-control"
+                                      rows="5"
+                                      placeholder="Your Message"
+                                      required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg">
+                        Send Message
+                    </button>
+
+                </form>
+
+                <p id="formMessage" class="mt-3"></p>
 
             </div>
-        <h3 class="certificate-heading">Certifications</h3>
-        <div class="education-card">
-            <p>UI/UX Design - Nandi Mahindra</p>
-            <p>Adobe Photoshop Certification</p>
         </div>
-
-
-
     </div>
-</section>
-
-
-<!--- Contact Section --->
-<section class="contact section" id="contact">
-
-    <h2 class="section-title">Contact <span>Me</span></h2>
-
-    <p class="contact-description">
-        Have a project or opportunity in mind?
-        Feel free to contact me.
-    </p>
-
-    <form id="contactForm">
-
-        <input type="text" id="name"
-               placeholder="Your Name" required>
-
-        <input type="email" id="email"
-               placeholder="Your Email" required>
-
-        <textarea id="message"
-                  placeholder="Your Message"
-        rows="5" required></textarea>
-
-        <button type="submit" class="btn">Send Message</button>
-
-
-    </form>
 </section>
 
 
 <!-- FOOTER -->
-<footer>
+<footer class="bg-dark text-white text-center py-4">
 
-    <p>
+    <p class="mb-2">
         © 2026 Priyanka Sharma. All Rights Reserved.
     </p>
 
-
-    <a href="#home">Back to Top ↑</a>
+    <a href="#home" class="text-warning text-decoration-none">
+        Back to Top ↑
+    </a>
 
 </footer>
 
 
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
-
+<!-- Custom JavaScript -->
+<script src="script.js"></script>
 
 </body>
 </html>
