@@ -1,507 +1,130 @@
 
-/* =========================
-   UNIVERSAL STYLING
-========================= */
+/* GENERAL STYLING */
 
 * {
     box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    scroll-behavior: smooth;
 }
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: #f8f9fc;
-    color: #333;
-    line-height: 1.6;
+    scroll-behavior: smooth;
 }
 
-:root {
-    --primary: #6c63ff;
-    --dark: #22223b;
-    --light: #ffffff;
-}
-
-
-/* =========================
-   NAVBAR
-========================= */
-
-header {
-    background: white;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
-
-.navbar {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 18px 20px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    color: var(--dark);
-    font-size: 26px;
-}
-
-.logo span {
-    color: var(--primary);
-}
-
-/* Desktop Navigation */
-
-.nav-links {
-    display: flex;
-    list-style: none;
-    gap: 25px;
-}
-
-.nav-links a {
-    text-decoration: none;
-    color: #333;
-    font-size: 14px;
-    font-weight: 600;
-}
-
-.nav-links a:hover {
-    color: var(--primary);
-}
-
-/* Hide Mobile Menu on Desktop */
-
-.mobile-menu {
-    display: none;
-}
-
-.menu-btn {
-    list-style: none;
-    cursor: pointer;
-    font-size: 28px;
-}
-
-.menu-btn::-webkit-details-marker {
-    display: none;
-}
-
-
-/* =========================
-   HOME SECTION
-========================= */
-
-.home {
-    min-height: 85vh;
-    display: flex;
-    align-items: center;
-    padding: 60px 10%;
-
-    background: linear-gradient(
-            135deg,
-            #f8f9fc,
-            #e9e7ff
-    );
-}
-
-.home-content {
-    max-width: 700px;
-}
-
-.welcome {
-    color: var(--primary);
-    font-weight: 800;
-    letter-spacing: 2px;
-    margin-bottom: 15px;
-}
-
-.home h1 {
-    font-size: 42px;
-    color: var(--dark);
-}
-
-.home h1 span {
-    color: var(--primary);
-}
-
-.home h2 {
-    font-size: 26px;
-    margin: 10px 0;
-}
-
-.home-content > p:not(.welcome) {
-    margin: 20px 0;
-    color: #666;
-}
-
-.home-buttons {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.btn {
-    display: inline-block;
-    padding: 12px 25px;
-    background: var(--primary);
-    color: white;
-    border: none;
-    font-size: 15px;
-    border-radius: 6px;
-    text-decoration: none;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.btn:hover {
-    background: #5148d8;
-    transform: translateY(-3px);
-}
-
-.secondary-btn {
-    background: transparent;
-    border: 2px solid var(--primary);
-    color: var(--primary);
-}
-
-.secondary-btn:hover {
-    color: white;
-}
-
-
-/* =========================
-   COMMON SECTION
-========================= */
-
-.section {
-    padding: 80px 10%;
+section {
+    scroll-margin-top: 70px;
 }
 
 .section-title {
-    text-align: center;
-    font-size: 32px;
-    margin-bottom: 40px;
-    color: var(--dark);
-}
-
-.section-title span {
-    color: var(--primary);
+    font-weight: 700;
 }
 
 
-/* =========================
-   ABOUT SECTION
-========================= */
+/* NAVBAR */
 
-.about-content {
-    max-width: 800px;
-    margin: 0 auto;
-    text-align: center;
+.navbar-brand {
+    font-size: 26px;
 }
 
-.about-text h3 {
-    margin-bottom: 15px;
-    color: var(--primary);
-}
-
-.about-text p {
-    color: #666;
-    margin-bottom: 15px;
-}
-
-
-/* =========================
-   SKILLS SECTION
-========================= */
-
-.skills {
-    background: white;
-}
-
-.skills-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.skills-card {
-    padding: 30px 20px;
-    background: #f8f9fc;
-    border-radius: 10px;
-    text-align: center;
-
-    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+.nav-link {
+    margin-left: 12px;
     transition: 0.3s;
 }
 
-.skills-card h3 {
-    color: var(--primary);
-    margin-bottom: 10px;
-}
-
-.skills-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+.nav-link:hover {
+    color: #ffc107 !important;
 }
 
 
-/* =========================
-   PROJECTS SECTION
-========================= */
+/* HOME SECTION */
 
-.projects-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+.home-section {
+    background: #22223b;
+    color: white;
+    padding-top: 70px;
 }
+
+
+/* ABOUT SECTION */
+
+.about-card {
+    background: white;
+    border-left: 5px solid #0d6efd;
+    line-height: 1.8;
+}
+
+
+/* SKILLS SECTION */
+
+.skill-card {
+    border: none;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+
+/* PROJECT SECTION */
 
 .project-card {
-    padding: 25px;
-    background: white;
-    border-radius: 10px;
-
-    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    border: none;
+    border-radius: 12px;
     transition: 0.3s;
-}
-
-.project-card h3 {
-    color: var(--primary);
-    margin-bottom: 12px;
-}
-
-.project-card p {
-    color: #666;
-    margin-bottom: 15px;
 }
 
 .project-card:hover {
-    transform: translateY(-7px);
-}
-
-.project-card .technology {
-    color: var(--dark);
-    font-weight: 600;
-    font-size: 13px;
+    transform: translateY(-8px);
 }
 
 
-/* =========================
-   EDUCATION SECTION
-========================= */
-
-.education {
-    background: white;
-}
-
-.education-container {
-    max-width: 750px;
-    margin: 0 auto;
-    display: grid;
-    gap: 20px;
-}
+/* EDUCATION SECTION */
 
 .education-card {
-    background: #f8f9fc;
-    border-radius: 15px;
-    padding: 25px;
-    margin-bottom: 15px;
-}
-
-.education-card p {
-    color: #666;
-}
-
-.certificate-heading {
-    text-align: center;
-    margin: 35px 0 20px;
-    color: var(--primary);
+    border: none;
+    border-left: 5px solid #0d6efd;
+    border-radius: 10px;
 }
 
 
-/* =========================
-   CONTACT SECTION
-========================= */
+/* CONTACT SECTION */
 
-.contact {
-    text-align: center;
+#contact .form-control {
+    border-radius: 8px;
 }
 
-.contact-description {
-    color: #666;
-    margin-bottom: 25px;
-}
-
-#contactForm {
-    max-width: 600px;
-    margin: auto;
-
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-#contactForm input,
-#contactForm textarea {
-    width: 100%;
-    padding: 15px;
-    border: 1px solid #ddd;
-    border-radius: 6px;
-    font-family: inherit;
-    font-size: 14px;
-    outline: none;
-}
-
-#contactForm input:focus,
-#contactForm textarea:focus {
-    border-color: var(--primary);
-}
-
-#contactForm button {
-    align-self: center;
+#contact button {
+    padding: 12px 30px;
 }
 
 
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 footer {
-    background: var(--dark);
-    color: white;
-    text-align: center;
-    padding: 25px 15px;
-}
-
-footer a {
-    display: inline-block;
-    margin-top: 10px;
-    color: #aaa5ff;
-    text-decoration: none;
+    margin-top: 20px;
 }
 
 
-/* =========================
-   TABLET RESPONSIVE DESIGN
-========================= */
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 768px) {
 
-    /* Navbar */
-
-    .navbar {
-        position: relative;
+    .home-section {
+        text-align: center;
     }
 
-    /* Hide Desktop Links */
-
-    .desktop-menu {
-        display: none;
+    .home-section h1 {
+        font-size: 35px;
     }
 
-    /* Show Hamburger */
-
-    .mobile-menu {
-        display: block;
-        position: relative;
+    .home-section h2 {
+        font-size: 23px;
     }
 
-    .menu-btn {
-        font-size: 28px;
-        cursor: pointer;
-    }
-
-    /* Mobile Dropdown */
-
-    .mobile-menu .nav-links {
-        position: absolute;
-        top: 100%;
-        right: 0;
-
-        width: 200px;
-        background: white;
-
-        display: flex;
-        flex-direction: column;
-        gap: 0;
-
-        padding: 10px 20px;
-        list-style: none;
-
-        box-shadow: 0 5px 10px rgba(0,0,0,0.08);
-        border-radius: 8px;
-    }
-
-    /* Hide Menu When Closed */
-
-    .mobile-menu:not([open]) .nav-links {
-        display: none;
-    }
-
-    .mobile-menu .nav-links li {
-        padding: 12px 0;
-    }
-
-    /* Home */
-
-    .home {
-        min-height: 75vh;
-        padding: 60px 7%;
-    }
-
-    .home h1 {
-        font-size: 32px;
-    }
-
-    .home h2 {
-        font-size: 22px;
-    }
-
-    /* Common Sections */
-
-    .section {
-        padding: 60px 7%;
-    }
-
-    /* Skills and Projects */
-
-    .skills-container,
-    .projects-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
-
-/* =========================
-   MOBILE RESPONSIVE DESIGN
-========================= */
-
-@media (max-width: 480px) {
-
-    .home h1 {
-        font-size: 28px;
-    }
-
-    .home h1 span {
-        font-size: 28px;
-    }
-
-    .section-title {
-        font-size: 26px;
-    }
-
-    .skills-container,
-    .projects-container {
-        grid-template-columns: 1fr;
-    }
-
-    .home-buttons {
-        flex-direction: column;
-        align-items: flex-start;
+    .home-section .lead {
+        font-size: 16px;
     }
 
 }
